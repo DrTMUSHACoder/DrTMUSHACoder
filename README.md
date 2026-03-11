@@ -5,7 +5,9 @@ With 24+ years of experience across academia, research, and industry, I speciali
 Currently serving as a Professor and R&D Team Member at Ramachandra College of Engineering, I lead research initiatives, mentor innovation-driven teams, and collaborate on AI-powered systems, smart IoT platforms, and emerging quantum-enabled technologies. My work actively supports government-funded innovation programs, national technology missions, and startup ecosystem development. 
 
 I bring a strong blend of technical depth, research leadership, and product development experience, with expertise spanning:
+
 • Artificial Intelligence, Machine Learning & Predictive Analytics
+
 • Internet of Things (IoT) & Smart System Engineering
 • Quantum Computing & Quantum-enabled Software Systems
 • Blockchain & Secure Distributed Platforms
